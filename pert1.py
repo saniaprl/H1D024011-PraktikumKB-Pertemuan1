@@ -5,7 +5,8 @@ Praktikum Kecerdasan Buatan - Pertemuan 1
 =============================================
 '''
 
-import random    
+import random
+import time    
 from datetime import datetime
 
 def tampilkan_judul():
@@ -41,7 +42,6 @@ def minta_pilihan(jumlah):
     return pilihan
 
 def proses_keputusan(pilihan):
-    import time
     print("\nMemproses keputusan", end="")   #end="" agar teks tidak pindah baris setelahnya
 
     for _ in range(3):
